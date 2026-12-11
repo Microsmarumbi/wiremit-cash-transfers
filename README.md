@@ -50,6 +50,9 @@ The tests cover transfer creation, fee calculation and validation.
 ## 3. What I Would Do Next
 
 - Add authentication and authorization.
-- Integrate a real payment provider.
-- Add more automated tests, including integration tests.
 - Improve frontend validation and user experience.
+  
+## 4. Focused more on
+
+- l focused more on backend layered architecture.
+  
